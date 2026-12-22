@@ -68,7 +68,7 @@ fun generateSvg(state: LayoutState, size: Int = 32, stroke: Double = 3.5): Strin
 
     println("Success")
 
-    return """ы
+    return """
 <svg xmlns="http://www.w3.org/2000/svg" width="$size" height="$size" viewBox="0 0 $size $size">
   <defs>
     <linearGradient id="pineGrad" x1="0" y1="0" x2="0" y2="1">
