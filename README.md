@@ -4,7 +4,7 @@
 
 ## Сборка и запуск
 
-Нужны Linux x64, установленный Hyprland и `hyprctl`.
+Проверялось на Linux x64.
 
 ```sh
 ./gradlew linkReleaseExecutableLinuxX64
